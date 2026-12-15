@@ -1,0 +1,12 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091"
+	},
+	"id": "gdps1000.modhub",
+	"name": "GDPS1000 Mod Hub",
+	"version": "v1.0.0",
+	"developer": "Amir",
+	"description": "Custom Mod Hub button in Main Menu"
+}
