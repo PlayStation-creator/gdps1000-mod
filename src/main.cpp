@@ -26,8 +26,9 @@ class $modify(GDPSMenuLayer, MenuLayer) {
             "GDPS1000 Mod Hub",
             "<cy>FREE:</c> 1/2 мода, лимит 100 скачиваний, Globed Lite\n"
             "<cp>PREMIUM (100 монет):</c> Полный мод, ИИ-генератор, 1000 скачиваний, Globed Full",
-            "Закрыть",
-            "Открыть Hub",
+            "All Created by DXREGAMER (GD Account) send message its a report",
+            "Close the Information",
+            "Open The Hub",
             [](auto, bool btn2) {
                 if (btn2) {
                     web::openLinkInBrowser("https://fhgdps.com");
