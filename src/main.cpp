@@ -1,5 +1,6 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
+#include <Geode/utils/web.hpp>
 
 using namespace geode::prelude;
 
@@ -7,9 +8,7 @@ class $modify(GDPSMenuLayer, MenuLayer) {
     bool init() {
         if (!MenuLayer::init()) return false;
 
-        auto spr = CircleButtonSprite::createWithSpriteFrameName(
-            "GJ_optionsBtn_001.png", 1.0f, CircleBaseColor::Gold, CircleBaseSize::MediumAlt
-        );
+        auto spr = CCSprite::createWithSpriteFrameName("GJ_optionsBtn_001.png");
         auto btn = CCMenuItemSpriteExtra::create(
             spr, this, menu_selector(GDPSMenuLayer::onOpenModHub)
         );
