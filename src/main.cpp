@@ -8,7 +8,7 @@ class $modify(GDPSMenuLayer, MenuLayer) {
     bool init() {
         if (!MenuLayer::init()) return false;
 
-        auto spr = CCSprite::createWithSpriteFrameName("GJ_optionsBtn_001.png");
+        auto spr = CCSprite::createWithSpriteFrameName("GJ_creatorBtn_001.png");
         auto btn = CCMenuItemSpriteExtra::create(
             spr, this, menu_selector(GDPSMenuLayer::onOpenModHub)
         );
@@ -24,11 +24,11 @@ class $modify(GDPSMenuLayer, MenuLayer) {
     void onOpenModHub(CCObject*) {
         geode::createQuickPopup(
             "GDPS1000 Mod Hub",
-            "<cy>FREE:</c> 1/2 мода, лимит 100 скачиваний, Globed Lite\n"
-            "<cp>PREMIUM (100 монет):</c> Полный мод, ИИ-генератор, 1000 скачиваний, Globed Full",
+            "<cy>FREE:</c> 1/2 Mod, 100 Downloads limit, Globed Lite\n"
+            "<cp>PREMIUM (100 Coins):</c> Full Mod, AI Creator, 1000 DLs, Globed Full\n"
             "All Created by DXREGAMER (GD Account) send message its a report",
-            "Close the Information",
-            "Open The Hub",
+            "Close Info",
+            "Open Hub",
             [](auto, bool btn2) {
                 if (btn2) {
                     web::openLinkInBrowser("https://fhgdps.com");
