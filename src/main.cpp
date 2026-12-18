@@ -31,7 +31,7 @@ class $modify(GDPSMenuLayer, MenuLayer) {
             "Open Hub",
             [](auto, bool btn2) {
                 if (btn2) {
-                    web::openLinkInBrowser("https://fhgdps.com");
+                    web::openLinkInBrowser("https://gdps100.ps.fhgdps.com/mod_maker.php");
                 }
             }
         );
